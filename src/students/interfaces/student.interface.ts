@@ -8,5 +8,15 @@ export interface Student {
   promedio: number;
   documento: string;
   email: string;
-  estado: 'ACTIVO ' | 'INACTIVO '| 'GRADUADO' | 'RETIRADO';
+  estado:'ACTIVO' | 'INACTIVO' | 'GRADUADO' | 'RETIRADO';
 }
+//select*from  students
+//where estado = 'ACTIVO'
+//return this.repository.find({ where: 
+// { estado: 'ACTIVO' } 
+// });
+//si estan con Nest.js TypeORM, Prisma
+//c# Entity Framework Core
+//Java Hibernate
+//php Eloquet
+//python Django ORM,sqlchemy

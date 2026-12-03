@@ -11,7 +11,7 @@ export const STUDENTS: Student[] = [
     promedio: 70,
     documento: '12345678',
     email: 'roberth.melgar@gmail.com',
-    estado: 'INACTIVO '
+    estado: 'INACTIVO'
   }, 
   {
     id: 2,
@@ -23,7 +23,7 @@ export const STUDENTS: Student[] = [
     promedio: 100,
     documento: '12345670',
     email: 'melissa.montano@gmail.com',
-    estado: 'ACTIVO '
+    estado: 'ACTIVO'
   }, 
   {
     id: 3,
@@ -35,7 +35,7 @@ export const STUDENTS: Student[] = [
     promedio: 79,
     documento: '12345600',
     email: 'mateo.perez@gmail.com',
-    estado: 'ACTIVO '
+    estado: 'ACTIVO'
   },
   {
     id: 4,
@@ -59,7 +59,7 @@ export const STUDENTS: Student[] = [
     promedio: 88,
     documento: '12345605',
     email: 'declan.rice@gmail.com',
-    estado: 'ACTIVO '
+    estado: 'ACTIVO'
   },
   {
     id: 6,
