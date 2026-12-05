@@ -16,7 +16,7 @@ export class StudentEntity {
   @Column()
   apellidos: string;
 
-  @Column({ unique: true })
+  @Column({ unique: true })//unico
   matricula: string;
 
   @Column()
